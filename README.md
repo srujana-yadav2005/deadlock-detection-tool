@@ -24,3 +24,7 @@ Detects deadlock and displays the Wait-For Graph.
 
 ## Author
 C.Srujana
+
+##Screenshot
+![Deadlock Tool UI](screenshots/ui.png)
+
